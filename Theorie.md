@@ -1,0 +1,5 @@
+- Echtes Sudoku + Regeln
+- Algorithmen
+- Django (warum?)
+- (Umsetzung)
+- 
