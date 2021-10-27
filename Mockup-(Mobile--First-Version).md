@@ -1,1 +1,2 @@
-- [Figma](https://www.figma.com/file/EMhbaKQhXhbjT0zzQLGKfB/Studienarbeit?node-id=1%3A2)
+- [Figma Team](https://www.figma.com/team_invite/redeem/7KxN5nfBWyJQUYWGeVdzFn)
+
