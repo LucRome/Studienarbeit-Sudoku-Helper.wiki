@@ -12,3 +12,4 @@ var: str = "abc"
 def my_fn(p: str) -> str:
     return "ab"
 ```
+    - not neccessary to add in generated code
