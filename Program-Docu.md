@@ -7,12 +7,12 @@
 - Orientation:
     - Fields:
 ```
- y (columns)
+ y = row
  ^
 0|
  |
 8|
--|--------> x (rows)
+-|--------> x = column
   0      8 
 ```
         - Access: `fields[column][row]`
