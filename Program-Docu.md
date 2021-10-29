@@ -7,15 +7,15 @@
 - Orientation:
     - Fields:
 ```
- y
+ y (columns)
  ^
 0|
  |
 8|
--|--------> x
+-|--------> x (rows)
   0      8 
 ```
-        - Access: `fields[y][x]`
+        - Access: `fields[column][row]`
 
    - Blocks:
 ```
