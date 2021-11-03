@@ -1,5 +1,5 @@
 # General
-- file- and foldernames are **lowercase**
+- file- and foldernames are **snake_case**
 - Classnames: CamelCase
 - functions and variables: snake_case
 
