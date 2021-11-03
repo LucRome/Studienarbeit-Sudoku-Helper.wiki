@@ -15,7 +15,7 @@
 -|--------> x = column
   0      8 
 ```
-        - Access: `fields[column][row]`
+        - Access: `fields[row][column]`
 
    - Blocks:
 ```
