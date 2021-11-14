@@ -5,4 +5,16 @@
 # IDE and Plugins
 * VsCode
 * Plugins:
-    * Python
+    * Core:
+        * Python
+        * Django
+    * Additional (useful):
+        * Eventlistener IntelliSense
+        * Git Graph
+        * GitLens
+        * IntelliSense for CSS class names in Html
+
+# Setup:
+* use `Studienarbeit-Sudoku-Helper` as Workspace Folder (open this Folder in VSCode)
+* to enable correct linting in Python set Setting `python.linting.cwd` to `src`
+* 
