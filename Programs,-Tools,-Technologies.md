@@ -2,6 +2,11 @@
 * Python: V. 3.10.0
 * Django: V. 3.2.8
 
+# Frontend Bibs:
+* Bootstrap: V. 4.5.2
+* JQuery: V. 3.4.1
+* Icons: From Google Fonts
+
 # IDE and Plugins
 * VsCode
 * Plugins:
