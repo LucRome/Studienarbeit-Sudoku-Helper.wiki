@@ -3,7 +3,7 @@
 * Django: V. 3.2.8
 
 # Frontend Bibs:
-* Bootstrap: V. 4.5.2
+* Bootstrap: V. 5.1.2
 * JQuery: V. 3.4.1
 * Icons: From Google Fonts
 
