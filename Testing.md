@@ -6,9 +6,10 @@
 **Algorithmen:**
 * Für jeden Algorithmus ein Sudoku anlegen (z.B. die von der Website) und dann überprüfen ob die Änderungen korrekt durchgeführt werden
 **Sonstige Funktionen:**
-* TBD
+* Testen je nach Komplexität
+* Auch views testen idealerweise
 
 ### Frontend:
 **Checken:**
 * Anzeigen korrekt (Kandidaten, ...)
-*
+* Funktionieren Eingaben (Werte eingeben, Kandidaten toggeln, ...)
