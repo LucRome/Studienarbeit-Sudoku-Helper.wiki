@@ -1,10 +1,23 @@
 # Algorithm Returns:
 
 ## Steinbutt
+* Reihe (Spalte auch möglich?)
+* Wert
+* Felder in der Reihe 
+* Feld wo gelöscht
+* Sonstige betroffene Felder
+* *Evtl neue Klasse nötig?*
 
 ## Wolkenkratzer
+* Reihe (Spalte auch möglich?)
+* Wert
+* Felder wo gelockt
+* Felder wo gelöscht
 
 ## Schwertfisch-Col/Schwertfisch-Row
+* Zeilen & Spalten
+* Wert
+* Wo gelöscht
 
 ## Drachen
 
