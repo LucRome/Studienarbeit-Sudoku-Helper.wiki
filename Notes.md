@@ -26,7 +26,14 @@
 * Gelöscht? (am besten als normales Dict -> standardfunktionen nutzen)
 
 ## Viereck-Typ1
-
+* (Betroffene Zeilen/Spalten/Blöcke)
+* Betroffenen Felder (wo werden Kandidaten festgesetzt)
+* Kandidaten zum festsetzen
+* Gelöschte Kandidaten (Dict)
 ## Viereck-Typ2
+* Betroffene Einheiten (mit Typ)
+* Kandidaten zum Festsetzen (5 in Bsp.)
+* Felder in denen Kandidaten festgesetzt werden
+* Andere betroffene Felder
 
 ## Viereck-Typ3
