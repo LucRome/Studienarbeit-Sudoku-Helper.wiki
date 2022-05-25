@@ -20,6 +20,10 @@
 * Wo gelöscht
 
 ## Drachen
+* Zeile + Spalte + Block
+    * (Block ab Schritt 3 einfärben)
+* Wert
+* Gelöscht? (am besten als normales Dict -> standardfunktionen nutzen)
 
 ## Viereck-Typ1
 
